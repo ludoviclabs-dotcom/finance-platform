@@ -1,0 +1,92 @@
+{
+  "standard": [
+    "GHG Protocol Corporate Standard (2004, révisé 2015)",
+    "GHG Protocol Scope 2 Guidance (2015) — double comptabilisation location-based / market-based",
+    "GHG Protocol Corporate Value Chain (Scope 3) Standard (2011)",
+    "ESRS E1-6 (ESRS révisés, règlement délégué (UE) 2026/1563)"
+  ],
+  "gwp_set": "GIEC AR6 (2021), PRG à 100 ans",
+  "rounding": "Chaque ligne est arrondie au kgCO2e (0,001 tCO2e, demi-supérieur) ; tout agrégat est la somme exacte des lignes arrondies.",
+  "scope2_headline": "market_based",
+  "scope2_market_fallback_note": "Maroc : aucun mix résiduel publié pour ce réseau et aucun instrument contractuel. Conformément au Scope 2 Guidance (table 6.3, dernier niveau de la hiérarchie), la part non couverte est valorisée au facteur moyen du réseau, et signalée comme repli documenté.",
+  "scope1_process_emissions": "Poste 1C (procédés) : aucune émission identifiée. Les activités du groupe (usinage, bobinage, soudure, peinture, assemblage) ne mettent en œuvre aucune réaction chimique émettrice de GES ; les COV des cabines de peinture ne sont pas des gaz du protocole de Kyoto.",
+  "intra_group_flows": "Les achats et transports entre entités du groupe sont éliminés en consolidation, sauf le transport Tanger → Lyon confié à un transporteur tiers, compté en catégorie 4.",
+  "scope3_categories": [
+    {
+      "category": 1,
+      "status": "calculated",
+      "justification": "Achats de biens et services — moteur procurement.py (méthode physique si masse et facteur, sinon monétaire)."
+    },
+    {
+      "category": 2,
+      "status": "calculated",
+      "justification": "Biens d'équipement — méthode monétaire sur les investissements de l'exercice."
+    },
+    {
+      "category": 3,
+      "status": "calculated",
+      "justification": "Amont des combustibles et de l'électricité, pertes en ligne comprises, calculés sur les quantités des Scopes 1 et 2."
+    },
+    {
+      "category": 4,
+      "status": "calculated",
+      "justification": "Fret amont et fret aval payé par le groupe (livraisons des cabines, rendu destination)."
+    },
+    {
+      "category": 5,
+      "status": "calculated",
+      "justification": "Déchets des sites, par filière de traitement."
+    },
+    {
+      "category": 6,
+      "status": "calculated",
+      "justification": "Déplacements professionnels (avion, train, voiture de location) et nuitées."
+    },
+    {
+      "category": 7,
+      "status": "calculated",
+      "justification": "Domicile-travail reconstitué depuis l'enquête annuelle par site."
+    },
+    {
+      "category": 8,
+      "status": "excluded",
+      "justification": "Actifs loués en amont : aucun. Les bâtiments loués sont dans le périmètre de contrôle opérationnel et leurs consommations sont déjà en Scopes 1 et 2."
+    },
+    {
+      "category": 9,
+      "status": "calculated",
+      "justification": "Fret aval non payé par le groupe : moteurs et armoires vendus départ usine, transport organisé par le client."
+    },
+    {
+      "category": 10,
+      "status": "excluded",
+      "justification": "Transformation des produits vendus : moteurs, cabines et armoires sont montés sans transformation par les constructeurs ; l'énergie d'intégration est non significative et non mesurable."
+    },
+    {
+      "category": 11,
+      "status": "memo",
+      "justification": "Utilisation des produits vendus : produits intermédiaires dont l'usage final relève du constructeur du véhicule. Exclue du total, conformément à la faculté prévue par le Scope 3 Standard pour les produits intermédiaires. Les pertes du moteur sur sa durée de vie sont calculées en information complémentaire pour montrer l'ordre de grandeur."
+    },
+    {
+      "category": 12,
+      "status": "calculated",
+      "justification": "Fin de vie des produits vendus, matière par matière, d'après la nomenclature et les volumes vendus."
+    },
+    {
+      "category": 13,
+      "status": "excluded",
+      "justification": "Actifs loués en aval : le groupe ne loue aucun actif à des tiers."
+    },
+    {
+      "category": 14,
+      "status": "excluded",
+      "justification": "Franchises : sans objet, le groupe n'a pas de franchisés."
+    },
+    {
+      "category": 15,
+      "status": "excluded",
+      "justification": "Investissements : aucune participation financière hors périmètre de consolidation."
+    }
+  ],
+  "reference_date": "2027-02-15"
+}

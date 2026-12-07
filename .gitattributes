@@ -1,0 +1,6 @@
+# Paquet de cas figé (PR 1) : fichiers de données et générés toujours en LF,
+# y compris sur un poste Windows (core.autocrlf=true). Les empreintes SHA-256
+# portent sur le JSON canonique et restent donc stables même sans cette règle ;
+# celle-ci évite seulement des diffs parasites.
+apps/api/demo/scenarios/**/*.json text eol=lf
+apps/carbon/data/case-pack/*.json text eol=lf

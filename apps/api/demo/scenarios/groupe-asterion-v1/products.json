@@ -1,0 +1,147 @@
+{
+  "products": [
+    {
+      "key": "motor",
+      "entity": "asterion-motion",
+      "label": "Moteur de traction AX-250 (250 kW)",
+      "units_sold": {
+        "2025": 11200,
+        "2026": 12000
+      },
+      "process_scrap_rate": 0.05,
+      "bom": [
+        {
+          "material": "acier électrique",
+          "kg_per_unit": 118.0,
+          "end_of_life_factor": "FE-FDV-ACIER",
+          "purchase_material": "acier électrique"
+        },
+        {
+          "material": "acier",
+          "kg_per_unit": 24.0,
+          "end_of_life_factor": "FE-FDV-ACIER",
+          "purchase_material": "acier"
+        },
+        {
+          "material": "cuivre",
+          "kg_per_unit": 28.0,
+          "end_of_life_factor": "FE-FDV-CUIVRE",
+          "purchase_material": "cuivre"
+        },
+        {
+          "material": "aluminium",
+          "kg_per_unit": 46.0,
+          "end_of_life_factor": "FE-FDV-ALU",
+          "purchase_material": "aluminium"
+        },
+        {
+          "material": "aimants NdFeB",
+          "kg_per_unit": 3.2,
+          "end_of_life_factor": "FE-FDV-DEEE",
+          "purchase_material": "aimants NdFeB"
+        },
+        {
+          "material": "isolants et résines",
+          "kg_per_unit": 8.0,
+          "end_of_life_factor": "FE-FDV-PLASTIQUE",
+          "purchase_material": "isolants et résines"
+        }
+      ]
+    },
+    {
+      "key": "cabin",
+      "entity": "asterion-cabins",
+      "label": "Cabine et face avant de bus C-12",
+      "units_sold": {
+        "2025": 3650,
+        "2026": 3800
+      },
+      "process_scrap_rate": 0.05,
+      "bom": [
+        {
+          "material": "acier",
+          "kg_per_unit": 1350.0,
+          "end_of_life_factor": "FE-FDV-ACIER",
+          "purchase_material": "acier"
+        },
+        {
+          "material": "aluminium",
+          "kg_per_unit": 420.0,
+          "end_of_life_factor": "FE-FDV-ALU",
+          "purchase_material": "aluminium"
+        },
+        {
+          "material": "verre",
+          "kg_per_unit": 180.0,
+          "end_of_life_factor": "FE-FDV-VERRE",
+          "purchase_material": "verre"
+        },
+        {
+          "material": "composite verre-polyester",
+          "kg_per_unit": 260.0,
+          "end_of_life_factor": "FE-FDV-PLASTIQUE",
+          "purchase_material": "composite verre-polyester"
+        },
+        {
+          "material": "mousses et plastiques",
+          "kg_per_unit": 140.0,
+          "end_of_life_factor": "FE-FDV-PLASTIQUE",
+          "purchase_material": "mousses et plastiques"
+        },
+        {
+          "material": "peinture",
+          "kg_per_unit": 28.0,
+          "end_of_life_factor": "FE-FDV-PLASTIQUE",
+          "purchase_material": "peinture"
+        }
+      ]
+    },
+    {
+      "key": "cabinet",
+      "entity": "asterion-power",
+      "label": "Armoire de puissance PS-400",
+      "units_sold": {
+        "2025": 5450,
+        "2026": 6200
+      },
+      "process_scrap_rate": 0.05,
+      "bom": [
+        {
+          "material": "acier",
+          "kg_per_unit": 340.0,
+          "end_of_life_factor": "FE-FDV-ACIER",
+          "purchase_material": "acier"
+        },
+        {
+          "material": "cuivre",
+          "kg_per_unit": 47.0,
+          "end_of_life_factor": "FE-FDV-CUIVRE",
+          "purchase_material": "cuivre"
+        },
+        {
+          "material": "électronique",
+          "kg_per_unit": 62.0,
+          "end_of_life_factor": "FE-FDV-DEEE",
+          "purchase_material": null
+        },
+        {
+          "material": "plastiques et câbles",
+          "kg_per_unit": 32.0,
+          "end_of_life_factor": "FE-FDV-PLASTIQUE",
+          "purchase_material": "plastiques et câbles"
+        }
+      ]
+    }
+  ],
+  "use_phase_memo": [
+    {
+      "product": "motor",
+      "vehicle_km_per_year": 60000,
+      "lifetime_years": 12,
+      "traction_energy_kwh_per_km": 1.1,
+      "motor_efficiency": 0.95,
+      "electricity_factor": "FE-ELEC-UE-LB",
+      "rationale": "Bus urbain électrique : 60 000 km par an pendant 12 ans, 1,1 kWh/km d'énergie mécanique en sortie de moteur, rendement moyen du moteur 95 %. Seules les pertes du moteur sont comptées, valorisées au mix électrique moyen de l'Union européenne."
+    }
+  ]
+}

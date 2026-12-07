@@ -1,0 +1,946 @@
+{
+  "factors": [
+    {
+      "id": "FE-GAZ-NAT-COMB",
+      "label": "Gaz naturel — combustion (kWh PCS)",
+      "value": 0.187,
+      "unit": "kgCO2e/kWh_PCS",
+      "per_unit": "kWh_PCS",
+      "kind": "combustion",
+      "geography": "FR",
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-GAZ-NAT-AMONT",
+      "label": "Gaz naturel — amont (kWh PCS)",
+      "value": 0.0384,
+      "unit": "kgCO2e/kWh_PCS",
+      "per_unit": "kWh_PCS",
+      "kind": "upstream",
+      "geography": "FR",
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-GAZOLE-COMB",
+      "label": "Gazole routier — combustion",
+      "value": 2.49,
+      "unit": "kgCO2e/L",
+      "per_unit": "L",
+      "kind": "combustion",
+      "geography": "FR",
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-GAZOLE-AMONT",
+      "label": "Gazole routier — amont",
+      "value": 0.61,
+      "unit": "kgCO2e/L",
+      "per_unit": "L",
+      "kind": "upstream",
+      "geography": "FR",
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-ELEC-FR-LB",
+      "label": "Électricité France — mix moyen, production",
+      "value": 0.0436,
+      "unit": "kgCO2e/kWh",
+      "per_unit": "kWh",
+      "kind": "electricity_location",
+      "geography": "FR",
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-ELEC-FR-AMONT",
+      "label": "Électricité France — amont et pertes en ligne",
+      "value": 0.0084,
+      "unit": "kgCO2e/kWh",
+      "per_unit": "kWh",
+      "kind": "electricity_upstream",
+      "geography": "FR",
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-ELEC-MA-LB",
+      "label": "Électricité Maroc — mix moyen, production",
+      "value": 0.62,
+      "unit": "kgCO2e/kWh",
+      "per_unit": "kWh",
+      "kind": "electricity_location",
+      "geography": "MA",
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-ELEC-MA-AMONT",
+      "label": "Électricité Maroc — amont et pertes en ligne",
+      "value": 0.09,
+      "unit": "kgCO2e/kWh",
+      "per_unit": "kWh",
+      "kind": "electricity_upstream",
+      "geography": "MA",
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-ELEC-UE-LB",
+      "label": "Électricité Union européenne — mix moyen",
+      "value": 0.25,
+      "unit": "kgCO2e/kWh",
+      "per_unit": "kWh",
+      "kind": "electricity_location",
+      "geography": "EU",
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-ELEC-FR-RESIDUEL",
+      "label": "Mix résiduel France 2025 (CO2 direct)",
+      "value": 0.01711,
+      "unit": "kgCO2e/kWh",
+      "per_unit": "kWh",
+      "kind": "residual_mix",
+      "geography": "FR",
+      "source": {
+        "name": "Association of Issuing Bodies (AIB) — European Residual Mixes 2025",
+        "identifier": "Table 2, ligne FR, colonne CO2",
+        "version": "Version 1.0",
+        "published": "2026-05-26",
+        "url": "https://www.aib-net.org/sites/default/files/assets/eecs/Residual%20Mix/AIB_2025_Residual_Mix_Final%20Results_%2026052026.pdf",
+        "licence": "Publication publique de l'AIB",
+        "attribution": "© Association of Issuing Bodies, European Residual Mixes 2025",
+        "detail": "17,11 gCO2/kWh : émissions directes de CO2 uniquement (hors cycle de vie, hors autres gaz, hors pertes réseau)."
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "GWP-HFC32",
+      "label": "HFC-32 (R-32)",
+      "value": 771,
+      "unit": "kgCO2e/kg",
+      "per_unit": "kg",
+      "kind": "gwp",
+      "geography": null,
+      "source": {
+        "name": "GIEC — AR6, Groupe de travail I, chapitre 7, matériel supplémentaire, tableau 7.SM.7",
+        "identifier": null,
+        "version": "AR6 (2021)",
+        "published": "2021-08-09",
+        "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+        "licence": "Reproduction autorisée avec citation de la source (politique de droits d'auteur du GIEC)",
+        "attribution": "IPCC, 2021 : Climate Change 2021 — The Physical Science Basis, chapitre 7, tableau 7.SM.7",
+        "detail": "PRG à 100 ans."
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "GWP-HFC125",
+      "label": "HFC-125",
+      "value": 3740,
+      "unit": "kgCO2e/kg",
+      "per_unit": "kg",
+      "kind": "gwp",
+      "geography": null,
+      "source": {
+        "name": "GIEC — AR6, Groupe de travail I, chapitre 7, matériel supplémentaire, tableau 7.SM.7",
+        "identifier": null,
+        "version": "AR6 (2021)",
+        "published": "2021-08-09",
+        "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+        "licence": "Reproduction autorisée avec citation de la source (politique de droits d'auteur du GIEC)",
+        "attribution": "IPCC, 2021 : Climate Change 2021 — The Physical Science Basis, chapitre 7, tableau 7.SM.7",
+        "detail": "PRG à 100 ans."
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "GWP-SF6",
+      "label": "Hexafluorure de soufre (SF6)",
+      "value": 25200,
+      "unit": "kgCO2e/kg",
+      "per_unit": "kg",
+      "kind": "gwp",
+      "geography": null,
+      "source": {
+        "name": "GIEC — AR6, Groupe de travail I, chapitre 7, matériel supplémentaire, tableau 7.SM.7",
+        "identifier": null,
+        "version": "AR6 (2021)",
+        "published": "2021-08-09",
+        "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+        "licence": "Reproduction autorisée avec citation de la source (politique de droits d'auteur du GIEC)",
+        "attribution": "IPCC, 2021 : Climate Change 2021 — The Physical Science Basis, chapitre 7, tableau 7.SM.7",
+        "detail": "PRG à 100 ans."
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-MAT-NDFEB",
+      "label": "Aimants NdFeB frittés",
+      "value": 30000,
+      "unit": "kgCO2e/t",
+      "per_unit": "t",
+      "kind": "material",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-MAT-CUIVRE",
+      "label": "Cuivre",
+      "value": 4050,
+      "unit": "kgCO2e/t",
+      "per_unit": "t",
+      "kind": "material",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-MAT-ALU",
+      "label": "Aluminium",
+      "value": 7000,
+      "unit": "kgCO2e/t",
+      "per_unit": "t",
+      "kind": "material",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-MAT-ACIER",
+      "label": "Acier",
+      "value": 2000,
+      "unit": "kgCO2e/t",
+      "per_unit": "t",
+      "kind": "material",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-MAT-VERRE",
+      "label": "Verre plat",
+      "value": 1140,
+      "unit": "kgCO2e/t",
+      "per_unit": "t",
+      "kind": "material",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-MAT-PLASTIQUE",
+      "label": "Plastiques et composites",
+      "value": 3000,
+      "unit": "kgCO2e/t",
+      "per_unit": "t",
+      "kind": "material",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-MON-MACHINES",
+      "label": "Machines et équipements (ratio monétaire)",
+      "value": 300,
+      "unit": "kgCO2e/keur",
+      "per_unit": "keur",
+      "kind": "monetary",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-MON-ELECTRONIQUE",
+      "label": "Produits électroniques (ratio monétaire)",
+      "value": 400,
+      "unit": "kgCO2e/keur",
+      "per_unit": "keur",
+      "kind": "monetary",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-MON-EQUIP-ELEC",
+      "label": "Équipements électriques (ratio monétaire)",
+      "value": 350,
+      "unit": "kgCO2e/keur",
+      "per_unit": "keur",
+      "kind": "monetary",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-MON-SERVICES",
+      "label": "Services aux entreprises (ratio monétaire)",
+      "value": 110,
+      "unit": "kgCO2e/keur",
+      "per_unit": "keur",
+      "kind": "monetary",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-FRET-PL",
+      "label": "Fret routier — ensemble articulé 40 t",
+      "value": 0.0839,
+      "unit": "kgCO2e/t.km",
+      "per_unit": "t.km",
+      "kind": "transport",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-FRET-MARITIME",
+      "label": "Fret maritime — porte-conteneurs",
+      "value": 0.0083,
+      "unit": "kgCO2e/t.km",
+      "per_unit": "t.km",
+      "kind": "transport",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-FRET-AERIEN",
+      "label": "Fret aérien long-courrier",
+      "value": 1.08,
+      "unit": "kgCO2e/t.km",
+      "per_unit": "t.km",
+      "kind": "transport",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-DECHET-METAL-RECYCL",
+      "label": "Déchets métalliques — recyclage",
+      "value": 33,
+      "unit": "kgCO2e/t",
+      "per_unit": "t",
+      "kind": "waste",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-DECHET-DIB-INCIN",
+      "label": "Déchets non dangereux — incinération avec valorisation",
+      "value": 380,
+      "unit": "kgCO2e/t",
+      "per_unit": "t",
+      "kind": "waste",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-DECHET-DIB-ENFOUI",
+      "label": "Déchets non dangereux — enfouissement",
+      "value": 500,
+      "unit": "kgCO2e/t",
+      "per_unit": "t",
+      "kind": "waste",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-DECHET-DANGEREUX",
+      "label": "Déchets dangereux — incinération",
+      "value": 900,
+      "unit": "kgCO2e/t",
+      "per_unit": "t",
+      "kind": "waste",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-DECHET-CARTON-RECYCL",
+      "label": "Cartons — recyclage",
+      "value": 30,
+      "unit": "kgCO2e/t",
+      "per_unit": "t",
+      "kind": "waste",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-AVION-CC",
+      "label": "Avion — moins de 1 000 km",
+      "value": 0.258,
+      "unit": "kgCO2e/p.km",
+      "per_unit": "p.km",
+      "kind": "travel",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-AVION-MC",
+      "label": "Avion — 1 000 à 3 500 km",
+      "value": 0.187,
+      "unit": "kgCO2e/p.km",
+      "per_unit": "p.km",
+      "kind": "travel",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-AVION-LC",
+      "label": "Avion — plus de 3 500 km",
+      "value": 0.152,
+      "unit": "kgCO2e/p.km",
+      "per_unit": "p.km",
+      "kind": "travel",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-TGV",
+      "label": "TGV",
+      "value": 0.00293,
+      "unit": "kgCO2e/p.km",
+      "per_unit": "p.km",
+      "kind": "travel",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-VOITURE",
+      "label": "Voiture — motorisation moyenne",
+      "value": 0.218,
+      "unit": "kgCO2e/km",
+      "per_unit": "km",
+      "kind": "travel",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-VOITURE-PKM",
+      "label": "Voiture — motorisation moyenne, conducteur seul",
+      "value": 0.218,
+      "unit": "kgCO2e/p.km",
+      "per_unit": "p.km",
+      "kind": "travel",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-HOTEL",
+      "label": "Nuitée d'hôtel",
+      "value": 6.9,
+      "unit": "kgCO2e/nuitee",
+      "per_unit": "nuitee",
+      "kind": "travel",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-TC-URBAIN",
+      "label": "Transports en commun urbains",
+      "value": 0.08,
+      "unit": "kgCO2e/p.km",
+      "per_unit": "p.km",
+      "kind": "travel",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-AUTOCAR",
+      "label": "Autocar",
+      "value": 0.0295,
+      "unit": "kgCO2e/p.km",
+      "per_unit": "p.km",
+      "kind": "travel",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-FDV-ACIER",
+      "label": "Fin de vie — acier",
+      "value": 30,
+      "unit": "kgCO2e/t",
+      "per_unit": "t",
+      "kind": "end_of_life",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-FDV-CUIVRE",
+      "label": "Fin de vie — cuivre",
+      "value": 30,
+      "unit": "kgCO2e/t",
+      "per_unit": "t",
+      "kind": "end_of_life",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-FDV-ALU",
+      "label": "Fin de vie — aluminium",
+      "value": 30,
+      "unit": "kgCO2e/t",
+      "per_unit": "t",
+      "kind": "end_of_life",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-FDV-VERRE",
+      "label": "Fin de vie — verre",
+      "value": 30,
+      "unit": "kgCO2e/t",
+      "per_unit": "t",
+      "kind": "end_of_life",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-FDV-PLASTIQUE",
+      "label": "Fin de vie — plastiques et composites",
+      "value": 900,
+      "unit": "kgCO2e/t",
+      "per_unit": "t",
+      "kind": "end_of_life",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    },
+    {
+      "id": "FE-FDV-DEEE",
+      "label": "Fin de vie — équipements électriques et électroniques",
+      "value": 200,
+      "unit": "kgCO2e/t",
+      "per_unit": "t",
+      "kind": "end_of_life",
+      "geography": null,
+      "source": {
+        "name": "PROVISOIRE — en attente de l'export Base Empreinte",
+        "identifier": null,
+        "version": "provisoire",
+        "published": "n/a",
+        "url": null,
+        "licence": "n/a",
+        "attribution": "n/a"
+      },
+      "uncertainty_pct": null,
+      "note": null
+    }
+  ],
+  "gwp_blends": [
+    {
+      "id": "GWP-R410A",
+      "label": "R-410A (50 % HFC-32 / 50 % HFC-125)",
+      "components": [
+        {
+          "gas": "HFC-32",
+          "mass_fraction": 0.5,
+          "gwp_factor": "GWP-HFC32"
+        },
+        {
+          "gas": "HFC-125",
+          "mass_fraction": 0.5,
+          "gwp_factor": "GWP-HFC125"
+        }
+      ]
+    }
+  ]
+}

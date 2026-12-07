@@ -1,0 +1,17 @@
+{
+  "fingerprint": "2881e1756761e1c2efe046756b3bb93964f07caa220d1b77de9ff9154f618d1c",
+  "format": "carbonco-case-pack/1",
+  "group_key": "groupe-asterion",
+  "hash_algorithm": "sha256 over canonical JSON (sorted keys, JS number format)",
+  "inputs": {
+    "activity.json": "07942d182beee5bdb9f1b188d8f7c21b2865e573e3487c27833f73ed1fd98687",
+    "factors.json": "2c2a5cab0c8c1b395e7c12718241ece5274d01786edf028bad60a124aed40840",
+    "methodology.json": "ddc9e9586da57ecf52febd9c04a6493d894f828410c8c3cfa79e4832a7f5112e",
+    "organisation.json": "95314e6dbec66dfc0f3153dd5816c939c8bde535122a86c5eda967438a0d4045",
+    "products.json": "4f3e2240e52ed6deb53a0e96e231c50b1f0ba15801311288278a9c8eec17bf05"
+  },
+  "outputs": {
+    "results.json": "78e0fbc3989acf7572c79d532cfdc037cbd4650b896a7da888d7f788e0022d89"
+  },
+  "synthetic": true
+}

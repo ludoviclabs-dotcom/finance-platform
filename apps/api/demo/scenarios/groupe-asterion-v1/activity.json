@@ -1,0 +1,2823 @@
+{
+  "fuel": [
+    {
+      "id": "S1-2025-MOT-GAZOLE",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "site": null,
+      "label": "Gazole — véhicules de service et engins de cour",
+      "evidence": {
+        "type": "relevés de cartes carburant",
+        "reference": "CARB-MOT-2025"
+      },
+      "data_status": "verified",
+      "quantity": 41200,
+      "unit": "L",
+      "combustion_factor": "FE-GAZOLE-COMB",
+      "upstream_factor": "FE-GAZOLE-AMONT",
+      "bege_post": "1B"
+    },
+    {
+      "id": "S1-2025-CAB-GAZOLE",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "site": null,
+      "label": "Gazole — véhicules de service et engins de cour",
+      "evidence": {
+        "type": "relevés de cartes carburant",
+        "reference": "CARB-CAB-2025"
+      },
+      "data_status": "verified",
+      "quantity": 23100,
+      "unit": "L",
+      "combustion_factor": "FE-GAZOLE-COMB",
+      "upstream_factor": "FE-GAZOLE-AMONT",
+      "bege_post": "1B"
+    },
+    {
+      "id": "S1-2025-PWR-GAZOLE",
+      "entity": "asterion-power",
+      "year": 2025,
+      "site": null,
+      "label": "Gazole — véhicules de service et engins de cour",
+      "evidence": {
+        "type": "relevés de cartes carburant",
+        "reference": "CARB-PWR-2025"
+      },
+      "data_status": "verified",
+      "quantity": 9500,
+      "unit": "L",
+      "combustion_factor": "FE-GAZOLE-COMB",
+      "upstream_factor": "FE-GAZOLE-AMONT",
+      "bege_post": "1B"
+    },
+    {
+      "id": "S1-2026-MOT-GAZOLE",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "site": null,
+      "label": "Gazole — véhicules de service et engins de cour",
+      "evidence": {
+        "type": "relevés de cartes carburant",
+        "reference": "CARB-MOT-2026"
+      },
+      "data_status": "verified",
+      "quantity": 38400,
+      "unit": "L",
+      "combustion_factor": "FE-GAZOLE-COMB",
+      "upstream_factor": "FE-GAZOLE-AMONT",
+      "bege_post": "1B"
+    },
+    {
+      "id": "S1-2026-CAB-GAZOLE",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "site": null,
+      "label": "Gazole — véhicules de service et engins de cour",
+      "evidence": {
+        "type": "relevés de cartes carburant",
+        "reference": "CARB-CAB-2026"
+      },
+      "data_status": "verified",
+      "quantity": 21600,
+      "unit": "L",
+      "combustion_factor": "FE-GAZOLE-COMB",
+      "upstream_factor": "FE-GAZOLE-AMONT",
+      "bege_post": "1B"
+    },
+    {
+      "id": "S1-2026-PWR-GAZOLE",
+      "entity": "asterion-power",
+      "year": 2026,
+      "site": null,
+      "label": "Gazole — véhicules de service et engins de cour",
+      "evidence": {
+        "type": "relevés de cartes carburant",
+        "reference": "CARB-PWR-2026"
+      },
+      "data_status": "verified",
+      "quantity": 9800,
+      "unit": "L",
+      "combustion_factor": "FE-GAZOLE-COMB",
+      "upstream_factor": "FE-GAZOLE-AMONT",
+      "bege_post": "1B"
+    }
+  ],
+  "energy": [
+    {
+      "id": "S1-2025-LYO-GAZ",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "site": "lyon",
+      "label": "Gaz naturel — Lyon",
+      "evidence": {
+        "type": "factures mensuelles du distributeur",
+        "reference": "FAC-GAZ-LYO-2025-01 à 12"
+      },
+      "data_status": "verified",
+      "carrier": "natural_gas",
+      "unit": "kWh_PCS",
+      "months": [
+        765000.0,
+        703800.0,
+        612000.0,
+        489600.0,
+        397800.0,
+        336600.0,
+        275400.0,
+        183600.0,
+        367200.0,
+        520200.0,
+        673200.0,
+        795600.0
+      ],
+      "combustion_factor": "FE-GAZ-NAT-COMB",
+      "upstream_factor": "FE-GAZ-NAT-AMONT",
+      "location_factor": null,
+      "residual_mix_factor": null
+    },
+    {
+      "id": "S1-2025-GRE-GAZ",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "site": "grenoble",
+      "label": "Gaz naturel — Grenoble",
+      "evidence": {
+        "type": "factures mensuelles du distributeur",
+        "reference": "FAC-GAZ-GRE-2025-01 à 12"
+      },
+      "data_status": "verified",
+      "carrier": "natural_gas",
+      "unit": "kWh_PCS",
+      "months": [
+        297500.0,
+        273700.0,
+        238000.0,
+        190400.0,
+        154700.0,
+        130900.0,
+        107100.0,
+        71400.0,
+        142800.0,
+        202300.0,
+        261800.0,
+        309400.0
+      ],
+      "combustion_factor": "FE-GAZ-NAT-COMB",
+      "upstream_factor": "FE-GAZ-NAT-AMONT",
+      "location_factor": null,
+      "residual_mix_factor": null
+    },
+    {
+      "id": "S1-2025-STE-GAZ",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "site": "saint-etienne",
+      "label": "Gaz naturel — Saint Etienne",
+      "evidence": {
+        "type": "factures mensuelles du distributeur",
+        "reference": "FAC-GAZ-STE-2025-01 à 12"
+      },
+      "data_status": "verified",
+      "carrier": "natural_gas",
+      "unit": "kWh_PCS",
+      "months": [
+        1831250.0,
+        1684750.0,
+        1465000.0,
+        1172000.0,
+        952250.0,
+        805750.0,
+        659250.0,
+        439500.0,
+        879000.0,
+        1245250.0,
+        1611500.0,
+        1904500.0
+      ],
+      "combustion_factor": "FE-GAZ-NAT-COMB",
+      "upstream_factor": "FE-GAZ-NAT-AMONT",
+      "location_factor": null,
+      "residual_mix_factor": null
+    },
+    {
+      "id": "S2-2025-LYO-ELEC",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "site": "lyon",
+      "label": "Électricité — Lyon",
+      "evidence": {
+        "type": "factures mensuelles du fournisseur et relevés de compteur",
+        "reference": "FAC-ELEC-LYO-2025-01 à 12"
+      },
+      "data_status": "verified",
+      "carrier": "electricity",
+      "unit": "MWh",
+      "months": [
+        1621.0,
+        1547.3,
+        1639.4,
+        1528.9,
+        1510.4,
+        1565.7,
+        1436.8,
+        1068.4,
+        1584.1,
+        1639.4,
+        1621.0,
+        1657.6
+      ],
+      "combustion_factor": null,
+      "upstream_factor": "FE-ELEC-FR-AMONT",
+      "location_factor": "FE-ELEC-FR-LB",
+      "residual_mix_factor": "FE-ELEC-FR-RESIDUEL"
+    },
+    {
+      "id": "S2-2025-GRE-ELEC",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "site": "grenoble",
+      "label": "Électricité — Grenoble",
+      "evidence": {
+        "type": "factures mensuelles du fournisseur et relevés de compteur",
+        "reference": "FAC-ELEC-GRE-2025-01 à 12"
+      },
+      "data_status": "verified",
+      "carrier": "electricity",
+      "unit": "MWh",
+      "months": [
+        554.4,
+        529.2,
+        560.7,
+        522.9,
+        516.6,
+        535.5,
+        491.4,
+        365.4,
+        541.8,
+        560.7,
+        554.4,
+        567.0
+      ],
+      "combustion_factor": null,
+      "upstream_factor": "FE-ELEC-FR-AMONT",
+      "location_factor": "FE-ELEC-FR-LB",
+      "residual_mix_factor": "FE-ELEC-FR-RESIDUEL"
+    },
+    {
+      "id": "S2-2025-STE-ELEC",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "site": "saint-etienne",
+      "label": "Électricité — Saint Etienne",
+      "evidence": {
+        "type": "factures mensuelles du fournisseur et relevés de compteur",
+        "reference": "FAC-ELEC-STE-2025-01 à 12"
+      },
+      "data_status": "verified",
+      "carrier": "electricity",
+      "unit": "MWh",
+      "months": [
+        1412.4,
+        1348.2,
+        1428.5,
+        1332.2,
+        1316.1,
+        1364.2,
+        1251.9,
+        930.9,
+        1380.3,
+        1428.5,
+        1412.4,
+        1444.4
+      ],
+      "combustion_factor": null,
+      "upstream_factor": "FE-ELEC-FR-AMONT",
+      "location_factor": "FE-ELEC-FR-LB",
+      "residual_mix_factor": "FE-ELEC-FR-RESIDUEL"
+    },
+    {
+      "id": "S2-2025-TNG-ELEC",
+      "entity": "asterion-power",
+      "year": 2025,
+      "site": "tanger",
+      "label": "Électricité — Tanger",
+      "evidence": {
+        "type": "factures mensuelles du fournisseur et relevés de compteur",
+        "reference": "FAC-ELEC-TNG-2025-01 à 12"
+      },
+      "data_status": "verified",
+      "carrier": "electricity",
+      "unit": "MWh",
+      "months": [
+        757.7,
+        723.2,
+        766.3,
+        714.6,
+        706.0,
+        731.9,
+        671.6,
+        499.4,
+        740.5,
+        766.3,
+        757.7,
+        774.8
+      ],
+      "combustion_factor": null,
+      "upstream_factor": "FE-ELEC-MA-AMONT",
+      "location_factor": "FE-ELEC-MA-LB",
+      "residual_mix_factor": null
+    },
+    {
+      "id": "S1-2026-LYO-GAZ",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "site": "lyon",
+      "label": "Gaz naturel — Lyon",
+      "evidence": {
+        "type": "factures mensuelles du distributeur",
+        "reference": "FAC-GAZ-LYO-2026-01 à 12"
+      },
+      "data_status": "verified",
+      "carrier": "natural_gas",
+      "unit": "kWh_PCS",
+      "months": [
+        730000.0,
+        671600.0,
+        584000.0,
+        467200.0,
+        379600.0,
+        321200.0,
+        262800.0,
+        175200.0,
+        350400.0,
+        496400.0,
+        642400.0,
+        759200.0
+      ],
+      "combustion_factor": "FE-GAZ-NAT-COMB",
+      "upstream_factor": "FE-GAZ-NAT-AMONT",
+      "location_factor": null,
+      "residual_mix_factor": null
+    },
+    {
+      "id": "S1-2026-GRE-GAZ",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "site": "grenoble",
+      "label": "Gaz naturel — Grenoble",
+      "evidence": {
+        "type": "factures mensuelles du distributeur",
+        "reference": "FAC-GAZ-GRE-2026-01 à 12"
+      },
+      "data_status": "verified",
+      "carrier": "natural_gas",
+      "unit": "kWh_PCS",
+      "months": [
+        288750.0,
+        265650.0,
+        231000.0,
+        184800.0,
+        150150.0,
+        127050.0,
+        103950.0,
+        69300.0,
+        138600.0,
+        196350.0,
+        254100.0,
+        300300.0
+      ],
+      "combustion_factor": "FE-GAZ-NAT-COMB",
+      "upstream_factor": "FE-GAZ-NAT-AMONT",
+      "location_factor": null,
+      "residual_mix_factor": null
+    },
+    {
+      "id": "S1-2026-STE-GAZ",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "site": "saint-etienne",
+      "label": "Gaz naturel — Saint Etienne",
+      "evidence": {
+        "type": "factures mensuelles du distributeur",
+        "reference": "FAC-GAZ-STE-2026-01 à 12"
+      },
+      "data_status": "verified",
+      "carrier": "natural_gas",
+      "unit": "kWh_PCS",
+      "months": [
+        1745000.0,
+        1605400.0,
+        1396000.0,
+        1116800.0,
+        907400.0,
+        767800.0,
+        628200.0,
+        418800.0,
+        837600.0,
+        1186600.0,
+        1535600.0,
+        1814800.0
+      ],
+      "combustion_factor": "FE-GAZ-NAT-COMB",
+      "upstream_factor": "FE-GAZ-NAT-AMONT",
+      "location_factor": null,
+      "residual_mix_factor": null
+    },
+    {
+      "id": "S2-2026-LYO-ELEC",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "site": "lyon",
+      "label": "Électricité — Lyon",
+      "evidence": {
+        "type": "factures mensuelles du fournisseur et relevés de compteur",
+        "reference": "FAC-ELEC-LYO-2026-01 à 12"
+      },
+      "data_status": "verified",
+      "carrier": "electricity",
+      "unit": "MWh",
+      "months": [
+        1571.7,
+        1500.2,
+        1589.5,
+        1482.4,
+        1464.5,
+        1518.1,
+        1393.1,
+        1035.9,
+        1536.0,
+        1589.5,
+        1571.7,
+        1607.4
+      ],
+      "combustion_factor": null,
+      "upstream_factor": "FE-ELEC-FR-AMONT",
+      "location_factor": "FE-ELEC-FR-LB",
+      "residual_mix_factor": "FE-ELEC-FR-RESIDUEL"
+    },
+    {
+      "id": "S2-2026-GRE-ELEC",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "site": "grenoble",
+      "label": "Électricité — Grenoble",
+      "evidence": {
+        "type": "factures mensuelles du fournisseur et relevés de compteur",
+        "reference": "FAC-ELEC-GRE-2026-01 à 12"
+      },
+      "data_status": "verified",
+      "carrier": "electricity",
+      "unit": "MWh",
+      "months": [
+        540.3,
+        515.8,
+        546.5,
+        509.6,
+        503.5,
+        521.9,
+        478.9,
+        356.1,
+        528.0,
+        546.5,
+        540.3,
+        552.6
+      ],
+      "combustion_factor": null,
+      "upstream_factor": "FE-ELEC-FR-AMONT",
+      "location_factor": "FE-ELEC-FR-LB",
+      "residual_mix_factor": "FE-ELEC-FR-RESIDUEL"
+    },
+    {
+      "id": "S2-2026-STE-ELEC",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "site": "saint-etienne",
+      "label": "Électricité — Saint Etienne",
+      "evidence": {
+        "type": "factures mensuelles du fournisseur et relevés de compteur",
+        "reference": "FAC-ELEC-STE-2026-01 à 12"
+      },
+      "data_status": "verified",
+      "carrier": "electricity",
+      "unit": "MWh",
+      "months": [
+        1383.4,
+        1320.5,
+        1399.1,
+        1304.8,
+        1289.0,
+        1336.2,
+        1226.2,
+        911.8,
+        1351.9,
+        1399.1,
+        1383.4,
+        1414.6
+      ],
+      "combustion_factor": null,
+      "upstream_factor": "FE-ELEC-FR-AMONT",
+      "location_factor": "FE-ELEC-FR-LB",
+      "residual_mix_factor": "FE-ELEC-FR-RESIDUEL"
+    },
+    {
+      "id": "S2-2026-TNG-ELEC",
+      "entity": "asterion-power",
+      "year": 2026,
+      "site": "tanger",
+      "label": "Électricité — Tanger",
+      "evidence": {
+        "type": "factures mensuelles du fournisseur et relevés de compteur",
+        "reference": "FAC-ELEC-TNG-2026-01 à 12"
+      },
+      "data_status": "verified",
+      "carrier": "electricity",
+      "unit": "MWh",
+      "months": [
+        825.4,
+        787.9,
+        834.8,
+        778.5,
+        769.2,
+        797.3,
+        731.6,
+        544.0,
+        806.7,
+        834.8,
+        825.4,
+        844.4
+      ],
+      "combustion_factor": null,
+      "upstream_factor": "FE-ELEC-MA-AMONT",
+      "location_factor": "FE-ELEC-MA-LB",
+      "residual_mix_factor": null
+    }
+  ],
+  "refrigerants": [
+    {
+      "id": "S1-2025-LYO-R410A",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "site": "lyon",
+      "label": "Fuites de R-410A — climatisation et groupes froids",
+      "evidence": {
+        "type": "registre des interventions sur équipements (fiche d'intervention)",
+        "reference": "FI-LYO-R-410A-2025"
+      },
+      "data_status": "verified",
+      "quantity_kg": 22,
+      "gas": "R-410A",
+      "gwp_ref": "GWP-R410A"
+    },
+    {
+      "id": "S1-2025-STE-R410A",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "site": "saint-etienne",
+      "label": "Fuites de R-410A — climatisation et groupes froids",
+      "evidence": {
+        "type": "registre des interventions sur équipements (fiche d'intervention)",
+        "reference": "FI-STE-R-410A-2025"
+      },
+      "data_status": "verified",
+      "quantity_kg": 31,
+      "gas": "R-410A",
+      "gwp_ref": "GWP-R410A"
+    },
+    {
+      "id": "S1-2025-STE-R32",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "site": "saint-etienne",
+      "label": "Fuites de R-32 — climatisation et groupes froids",
+      "evidence": {
+        "type": "registre des interventions sur équipements (fiche d'intervention)",
+        "reference": "FI-STE-R-32-2025"
+      },
+      "data_status": "verified",
+      "quantity_kg": 5,
+      "gas": "R-32",
+      "gwp_ref": "GWP-HFC32"
+    },
+    {
+      "id": "S1-2025-TNG-R410A",
+      "entity": "asterion-power",
+      "year": 2025,
+      "site": "tanger",
+      "label": "Fuites de R-410A — climatisation et groupes froids",
+      "evidence": {
+        "type": "registre des interventions sur équipements (fiche d'intervention)",
+        "reference": "FI-TNG-R-410A-2025"
+      },
+      "data_status": "verified",
+      "quantity_kg": 11,
+      "gas": "R-410A",
+      "gwp_ref": "GWP-R410A"
+    },
+    {
+      "id": "S1-2025-STE-SF6",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "site": "saint-etienne",
+      "label": "Fuites de SF6 — appoint de cellule HTA",
+      "evidence": {
+        "type": "registre des interventions sur équipements (fiche d'intervention)",
+        "reference": "FI-STE-SF6-2025"
+      },
+      "data_status": "verified",
+      "quantity_kg": 0.4,
+      "gas": "SF6",
+      "gwp_ref": "GWP-SF6"
+    },
+    {
+      "id": "S1-2026-LYO-R410A",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "site": "lyon",
+      "label": "Fuites de R-410A — climatisation et groupes froids",
+      "evidence": {
+        "type": "registre des interventions sur équipements (fiche d'intervention)",
+        "reference": "FI-LYO-R-410A-2026"
+      },
+      "data_status": "verified",
+      "quantity_kg": 18,
+      "gas": "R-410A",
+      "gwp_ref": "GWP-R410A"
+    },
+    {
+      "id": "S1-2026-STE-R410A",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "site": "saint-etienne",
+      "label": "Fuites de R-410A — climatisation et groupes froids",
+      "evidence": {
+        "type": "registre des interventions sur équipements (fiche d'intervention)",
+        "reference": "FI-STE-R-410A-2026"
+      },
+      "data_status": "verified",
+      "quantity_kg": 26,
+      "gas": "R-410A",
+      "gwp_ref": "GWP-R410A"
+    },
+    {
+      "id": "S1-2026-STE-R32",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "site": "saint-etienne",
+      "label": "Fuites de R-32 — climatisation et groupes froids",
+      "evidence": {
+        "type": "registre des interventions sur équipements (fiche d'intervention)",
+        "reference": "FI-STE-R-32-2026"
+      },
+      "data_status": "verified",
+      "quantity_kg": 7,
+      "gas": "R-32",
+      "gwp_ref": "GWP-HFC32"
+    },
+    {
+      "id": "S1-2026-TNG-R410A",
+      "entity": "asterion-power",
+      "year": 2026,
+      "site": "tanger",
+      "label": "Fuites de R-410A — climatisation et groupes froids",
+      "evidence": {
+        "type": "registre des interventions sur équipements (fiche d'intervention)",
+        "reference": "FI-TNG-R-410A-2026"
+      },
+      "data_status": "verified",
+      "quantity_kg": 14,
+      "gas": "R-410A",
+      "gwp_ref": "GWP-R410A"
+    },
+    {
+      "id": "S1-2026-STE-SF6",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "site": "saint-etienne",
+      "label": "Fuites de SF6 — appoint de cellule HTA",
+      "evidence": {
+        "type": "registre des interventions sur équipements (fiche d'intervention)",
+        "reference": "FI-STE-SF6-2026"
+      },
+      "data_status": "verified",
+      "quantity_kg": 0.3,
+      "gas": "SF6",
+      "gwp_ref": "GWP-SF6"
+    }
+  ],
+  "contracts": [
+    {
+      "id": "GO-2025-HYDRO-FR",
+      "year": 2025,
+      "instrument_type": "GO",
+      "technology": "hydraulique",
+      "country": "FR",
+      "volume_mwh": 12000,
+      "certificate_reference": "Registre EEX — annulation GO 2025 au profit d'Asterion (référence fictive GO-AST-2025)",
+      "allocations": {
+        "lyon": 12000
+      }
+    },
+    {
+      "id": "GO-2026-HYDRO-FR",
+      "year": 2026,
+      "instrument_type": "GO",
+      "technology": "hydraulique",
+      "country": "FR",
+      "volume_mwh": 24000,
+      "certificate_reference": "Registre EEX — annulation GO 2026 au profit d'Asterion (référence fictive GO-AST-2026)",
+      "allocations": {
+        "lyon": 17860,
+        "grenoble": 6140
+      }
+    }
+  ],
+  "purchases": [
+    {
+      "id": "S3C1-2025-MOT-NDFEB",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "label": "Aimants frittés NdFeB",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-MOT-NDFEB-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 2598600,
+      "quantity": 36.6,
+      "unit": "t",
+      "physical_factor": "FE-MAT-NDFEB",
+      "spend_factor": null,
+      "material": "aimants NdFeB"
+    },
+    {
+      "id": "S3C1-2025-MOT-CUIVRE",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "label": "Fil de cuivre émaillé",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-MOT-CUIVRE-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 3652320,
+      "quantity": 326.1,
+      "unit": "t",
+      "physical_factor": "FE-MAT-CUIVRE",
+      "spend_factor": null,
+      "material": "cuivre"
+    },
+    {
+      "id": "S3C1-2025-MOT-ALU",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "label": "Carters en aluminium moulé",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-MOT-ALU-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 3205550,
+      "quantity": 525.5,
+      "unit": "t",
+      "physical_factor": "FE-MAT-ALU",
+      "spend_factor": null,
+      "material": "aluminium"
+    },
+    {
+      "id": "S3C1-2025-MOT-TOLE",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "label": "Tôles magnétiques (acier électrique)",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-MOT-TOLE-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 3676660,
+      "quantity": 1414.1,
+      "unit": "t",
+      "physical_factor": "FE-MAT-ACIER",
+      "spend_factor": null,
+      "material": "acier électrique"
+    },
+    {
+      "id": "S3C1-2025-MOT-FORGE",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "label": "Arbres et pièces forgées en acier",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-MOT-FORGE-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 866760,
+      "quantity": 279.6,
+      "unit": "t",
+      "physical_factor": "FE-MAT-ACIER",
+      "spend_factor": null,
+      "material": "acier"
+    },
+    {
+      "id": "S3C1-2025-MOT-RESINE",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "label": "Isolants, résines et vernis d'imprégnation",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-MOT-RESINE-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 752800,
+      "quantity": 94.1,
+      "unit": "t",
+      "physical_factor": "FE-MAT-PLASTIQUE",
+      "spend_factor": null,
+      "material": "isolants et résines"
+    },
+    {
+      "id": "S3C1-2025-MOT-MECA",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "label": "Roulements et composants mécaniques usinés",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-MOT-MECA-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 53984000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-MACHINES",
+      "material": null
+    },
+    {
+      "id": "S3C1-2025-MOT-ELEC",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "label": "Capteurs, résolveurs et électronique de puissance",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-MOT-ELEC-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 34160000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-ELECTRONIQUE",
+      "material": null
+    },
+    {
+      "id": "S3C1-2025-MOT-SERV",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "label": "Services (ingénierie, informatique, maintenance, nettoyage)",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-MOT-SERV-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 10640000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-SERVICES",
+      "material": null
+    },
+    {
+      "id": "S3C1-2025-CAB-ACIER",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "label": "Tubes et tôles d'acier",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-CAB-ACIER-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 7502155,
+      "quantity": 5173.9,
+      "unit": "t",
+      "physical_factor": "FE-MAT-ACIER",
+      "spend_factor": null,
+      "material": "acier"
+    },
+    {
+      "id": "S3C1-2025-CAB-ALU",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "label": "Tôles et profilés d'aluminium",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-CAB-ALU-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 6825000,
+      "quantity": 1625.0,
+      "unit": "t",
+      "physical_factor": "FE-MAT-ALU",
+      "spend_factor": null,
+      "material": "aluminium"
+    },
+    {
+      "id": "S3C1-2025-CAB-VITRAGE",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "label": "Vitrages feuilletés et trempés (pare-brise, vitres latérales)",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-CAB-VITRAGE-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": "altiverre",
+      "spend_eur": 6636000,
+      "quantity": 663.6,
+      "unit": "t",
+      "physical_factor": "FE-MAT-VERRE",
+      "spend_factor": null,
+      "material": "verre"
+    },
+    {
+      "id": "S3C1-2025-CAB-COMPOSITE",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "label": "Panneaux composites verre-polyester",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-CAB-COMPOSITE-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 5922000,
+      "quantity": 987.0,
+      "unit": "t",
+      "physical_factor": "FE-MAT-PLASTIQUE",
+      "spend_factor": null,
+      "material": "composite verre-polyester"
+    },
+    {
+      "id": "S3C1-2025-CAB-MOUSSE",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "label": "Mousses, garnitures et pièces plastiques",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-CAB-MOUSSE-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 2894650,
+      "quantity": 526.3,
+      "unit": "t",
+      "physical_factor": "FE-MAT-PLASTIQUE",
+      "spend_factor": null,
+      "material": "mousses et plastiques"
+    },
+    {
+      "id": "S3C1-2025-CAB-PEINTURE",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "label": "Peintures et revêtements",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-CAB-PEINTURE-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 1057500,
+      "quantity": 117.5,
+      "unit": "t",
+      "physical_factor": "FE-MAT-PLASTIQUE",
+      "spend_factor": null,
+      "material": "peinture"
+    },
+    {
+      "id": "S3C1-2025-CAB-EQUIP",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "label": "Équipements achetés (portes, climatisation, tableaux de bord, faisceaux)",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-CAB-EQUIP-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 79935000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-EQUIP-ELEC",
+      "material": null
+    },
+    {
+      "id": "S3C1-2025-CAB-SERV",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "label": "Services (ingénierie, informatique, maintenance, nettoyage)",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-CAB-SERV-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 9216000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-SERVICES",
+      "material": null
+    },
+    {
+      "id": "S3C1-2025-PWR-ACIER",
+      "entity": "asterion-power",
+      "year": 2025,
+      "label": "Tôles d'acier pour enveloppes d'armoires",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-PWR-ACIER-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 3142720,
+      "quantity": 1964.2,
+      "unit": "t",
+      "physical_factor": "FE-MAT-ACIER",
+      "spend_factor": null,
+      "material": "acier"
+    },
+    {
+      "id": "S3C1-2025-PWR-CUIVRE",
+      "entity": "asterion-power",
+      "year": 2025,
+      "label": "Barres et câbles de cuivre",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-PWR-CUIVRE-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 2797200,
+      "quantity": 266.4,
+      "unit": "t",
+      "physical_factor": "FE-MAT-CUIVRE",
+      "spend_factor": null,
+      "material": "cuivre"
+    },
+    {
+      "id": "S3C1-2025-PWR-ELEC",
+      "entity": "asterion-power",
+      "year": 2025,
+      "label": "Composants électroniques (modules IGBT/SiC, cartes, capteurs)",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-PWR-ELEC-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 25070000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-ELECTRONIQUE",
+      "material": null
+    },
+    {
+      "id": "S3C1-2025-PWR-PLAST",
+      "entity": "asterion-power",
+      "year": 2025,
+      "label": "Plastiques, gaines et accessoires",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-PWR-PLAST-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 732400,
+      "quantity": 183.1,
+      "unit": "t",
+      "physical_factor": "FE-MAT-PLASTIQUE",
+      "spend_factor": null,
+      "material": "plastiques et câbles"
+    },
+    {
+      "id": "S3C1-2025-PWR-SERV",
+      "entity": "asterion-power",
+      "year": 2025,
+      "label": "Services (maintenance, informatique, gardiennage)",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-PWR-SERV-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 3588000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-SERVICES",
+      "material": null
+    },
+    {
+      "id": "S3C1-2025-GRP-SERV",
+      "entity": "asterion-industries",
+      "year": 2025,
+      "label": "Services du siège (conseil, audit, assurances, informatique)",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-GRP-SERV-2025"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 6100000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-SERVICES",
+      "material": null
+    },
+    {
+      "id": "S3C2-2025-MOT-CAPEX",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "label": "Bobineuses et bancs d'essai moteurs",
+      "evidence": {
+        "type": "registre des immobilisations",
+        "reference": "IMMO-MOT-CAPEX-2025"
+      },
+      "data_status": "verified",
+      "category": 2,
+      "supplier": null,
+      "spend_eur": 7900000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-MACHINES",
+      "material": null
+    },
+    {
+      "id": "S3C2-2025-CAB-CAPEX",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "label": "Cellule de soudage robotisée et rénovation de la cabine de peinture",
+      "evidence": {
+        "type": "registre des immobilisations",
+        "reference": "IMMO-CAB-CAPEX-2025"
+      },
+      "data_status": "verified",
+      "category": 2,
+      "supplier": null,
+      "spend_eur": 6100000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-MACHINES",
+      "material": null
+    },
+    {
+      "id": "S3C2-2025-PWR-CAPEX",
+      "entity": "asterion-power",
+      "year": 2025,
+      "label": "Ligne de report de composants (CMS)",
+      "evidence": {
+        "type": "registre des immobilisations",
+        "reference": "IMMO-PWR-CAPEX-2025"
+      },
+      "data_status": "verified",
+      "category": 2,
+      "supplier": null,
+      "spend_eur": 4800000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-MACHINES",
+      "material": null
+    },
+    {
+      "id": "S3C2-2025-GRP-CAPEX",
+      "entity": "asterion-industries",
+      "year": 2025,
+      "label": "Matériel informatique du groupe",
+      "evidence": {
+        "type": "registre des immobilisations",
+        "reference": "IMMO-GRP-CAPEX-2025"
+      },
+      "data_status": "verified",
+      "category": 2,
+      "supplier": null,
+      "spend_eur": 1500000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-ELECTRONIQUE",
+      "material": null
+    },
+    {
+      "id": "S3C1-2026-MOT-NDFEB",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "label": "Aimants frittés NdFeB",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-MOT-NDFEB-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 2783200,
+      "quantity": 39.2,
+      "unit": "t",
+      "physical_factor": "FE-MAT-NDFEB",
+      "spend_factor": null,
+      "material": "aimants NdFeB"
+    },
+    {
+      "id": "S3C1-2026-MOT-CUIVRE",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "label": "Fil de cuivre émaillé",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-MOT-CUIVRE-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 3913280,
+      "quantity": 349.4,
+      "unit": "t",
+      "physical_factor": "FE-MAT-CUIVRE",
+      "spend_factor": null,
+      "material": "cuivre"
+    },
+    {
+      "id": "S3C1-2026-MOT-ALU",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "label": "Carters en aluminium moulé",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-MOT-ALU-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 3434300,
+      "quantity": 563.0,
+      "unit": "t",
+      "physical_factor": "FE-MAT-ALU",
+      "spend_factor": null,
+      "material": "aluminium"
+    },
+    {
+      "id": "S3C1-2026-MOT-TOLE",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "label": "Tôles magnétiques (acier électrique)",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-MOT-TOLE-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 3939260,
+      "quantity": 1515.1,
+      "unit": "t",
+      "physical_factor": "FE-MAT-ACIER",
+      "spend_factor": null,
+      "material": "acier électrique"
+    },
+    {
+      "id": "S3C1-2026-MOT-FORGE",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "label": "Arbres et pièces forgées en acier",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-MOT-FORGE-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 928450,
+      "quantity": 299.5,
+      "unit": "t",
+      "physical_factor": "FE-MAT-ACIER",
+      "spend_factor": null,
+      "material": "acier"
+    },
+    {
+      "id": "S3C1-2026-MOT-RESINE",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "label": "Isolants, résines et vernis d'imprégnation",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-MOT-RESINE-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 806400,
+      "quantity": 100.8,
+      "unit": "t",
+      "physical_factor": "FE-MAT-PLASTIQUE",
+      "spend_factor": null,
+      "material": "isolants et résines"
+    },
+    {
+      "id": "S3C1-2026-MOT-MECA",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "label": "Roulements et composants mécaniques usinés",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-MOT-MECA-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 57840000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-MACHINES",
+      "material": null
+    },
+    {
+      "id": "S3C1-2026-MOT-ELEC",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "label": "Capteurs, résolveurs et électronique de puissance",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-MOT-ELEC-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 36600000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-ELECTRONIQUE",
+      "material": null
+    },
+    {
+      "id": "S3C1-2026-MOT-SERV",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "label": "Services (ingénierie, informatique, maintenance, nettoyage)",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-MOT-SERV-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 11200000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-SERVICES",
+      "material": null
+    },
+    {
+      "id": "S3C1-2026-CAB-ACIER",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "label": "Tubes et tôles d'acier",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-CAB-ACIER-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 7810425,
+      "quantity": 5386.5,
+      "unit": "t",
+      "physical_factor": "FE-MAT-ACIER",
+      "spend_factor": null,
+      "material": "acier"
+    },
+    {
+      "id": "S3C1-2026-CAB-ALU",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "label": "Tôles et profilés d'aluminium",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-CAB-ALU-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 7105560,
+      "quantity": 1691.8,
+      "unit": "t",
+      "physical_factor": "FE-MAT-ALU",
+      "spend_factor": null,
+      "material": "aluminium"
+    },
+    {
+      "id": "S3C1-2026-CAB-VITRAGE",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "label": "Vitrages feuilletés et trempés (pare-brise, vitres latérales)",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-CAB-VITRAGE-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": "altiverre",
+      "spend_eur": 6908000,
+      "quantity": 690.8,
+      "unit": "t",
+      "physical_factor": "FE-MAT-VERRE",
+      "spend_factor": null,
+      "material": "verre"
+    },
+    {
+      "id": "S3C1-2026-CAB-COMPOSITE",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "label": "Panneaux composites verre-polyester",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-CAB-COMPOSITE-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 6165000,
+      "quantity": 1027.5,
+      "unit": "t",
+      "physical_factor": "FE-MAT-PLASTIQUE",
+      "spend_factor": null,
+      "material": "composite verre-polyester"
+    },
+    {
+      "id": "S3C1-2026-CAB-MOUSSE",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "label": "Mousses, garnitures et pièces plastiques",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-CAB-MOUSSE-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 3014000,
+      "quantity": 548.0,
+      "unit": "t",
+      "physical_factor": "FE-MAT-PLASTIQUE",
+      "spend_factor": null,
+      "material": "mousses et plastiques"
+    },
+    {
+      "id": "S3C1-2026-CAB-PEINTURE",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "label": "Peintures et revêtements",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-CAB-PEINTURE-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 1101600,
+      "quantity": 122.4,
+      "unit": "t",
+      "physical_factor": "FE-MAT-PLASTIQUE",
+      "spend_factor": null,
+      "material": "peinture"
+    },
+    {
+      "id": "S3C1-2026-CAB-EQUIP",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "label": "Équipements achetés (portes, climatisation, tableaux de bord, faisceaux)",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-CAB-EQUIP-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 83220000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-EQUIP-ELEC",
+      "material": null
+    },
+    {
+      "id": "S3C1-2026-CAB-SERV",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "label": "Services (ingénierie, informatique, maintenance, nettoyage)",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-CAB-SERV-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 9600000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-SERVICES",
+      "material": null
+    },
+    {
+      "id": "S3C1-2026-PWR-ACIER",
+      "entity": "asterion-power",
+      "year": 2026,
+      "label": "Tôles d'acier pour enveloppes d'armoires",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-PWR-ACIER-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 3575200,
+      "quantity": 2234.5,
+      "unit": "t",
+      "physical_factor": "FE-MAT-ACIER",
+      "spend_factor": null,
+      "material": "acier"
+    },
+    {
+      "id": "S3C1-2026-PWR-CUIVRE",
+      "entity": "asterion-power",
+      "year": 2026,
+      "label": "Barres et câbles de cuivre",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-PWR-CUIVRE-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 3182550,
+      "quantity": 303.1,
+      "unit": "t",
+      "physical_factor": "FE-MAT-CUIVRE",
+      "spend_factor": null,
+      "material": "cuivre"
+    },
+    {
+      "id": "S3C1-2026-PWR-ELEC",
+      "entity": "asterion-power",
+      "year": 2026,
+      "label": "Composants électroniques (modules IGBT/SiC, cartes, capteurs)",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-PWR-ELEC-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 28520000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-ELECTRONIQUE",
+      "material": null
+    },
+    {
+      "id": "S3C1-2026-PWR-PLAST",
+      "entity": "asterion-power",
+      "year": 2026,
+      "label": "Plastiques, gaines et accessoires",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-PWR-PLAST-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 833200,
+      "quantity": 208.3,
+      "unit": "t",
+      "physical_factor": "FE-MAT-PLASTIQUE",
+      "spend_factor": null,
+      "material": "plastiques et câbles"
+    },
+    {
+      "id": "S3C1-2026-PWR-SERV",
+      "entity": "asterion-power",
+      "year": 2026,
+      "label": "Services (maintenance, informatique, gardiennage)",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-PWR-SERV-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 3900000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-SERVICES",
+      "material": null
+    },
+    {
+      "id": "S3C1-2026-GRP-SERV",
+      "entity": "asterion-industries",
+      "year": 2026,
+      "label": "Services du siège (conseil, audit, assurances, informatique)",
+      "evidence": {
+        "type": "grand livre fournisseurs et réceptions magasin",
+        "reference": "GL-GRP-SERV-2026"
+      },
+      "data_status": "verified",
+      "category": 1,
+      "supplier": null,
+      "spend_eur": 6400000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-SERVICES",
+      "material": null
+    },
+    {
+      "id": "S3C2-2026-MOT-CAPEX",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "label": "Bobineuses et bancs d'essai moteurs",
+      "evidence": {
+        "type": "registre des immobilisations",
+        "reference": "IMMO-MOT-CAPEX-2026"
+      },
+      "data_status": "verified",
+      "category": 2,
+      "supplier": null,
+      "spend_eur": 9400000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-MACHINES",
+      "material": null
+    },
+    {
+      "id": "S3C2-2026-CAB-CAPEX",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "label": "Cellule de soudage robotisée et rénovation de la cabine de peinture",
+      "evidence": {
+        "type": "registre des immobilisations",
+        "reference": "IMMO-CAB-CAPEX-2026"
+      },
+      "data_status": "verified",
+      "category": 2,
+      "supplier": null,
+      "spend_eur": 12600000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-MACHINES",
+      "material": null
+    },
+    {
+      "id": "S3C2-2026-PWR-CAPEX",
+      "entity": "asterion-power",
+      "year": 2026,
+      "label": "Ligne de report de composants (CMS)",
+      "evidence": {
+        "type": "registre des immobilisations",
+        "reference": "IMMO-PWR-CAPEX-2026"
+      },
+      "data_status": "verified",
+      "category": 2,
+      "supplier": null,
+      "spend_eur": 3200000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-MACHINES",
+      "material": null
+    },
+    {
+      "id": "S3C2-2026-GRP-CAPEX",
+      "entity": "asterion-industries",
+      "year": 2026,
+      "label": "Matériel informatique du groupe",
+      "evidence": {
+        "type": "registre des immobilisations",
+        "reference": "IMMO-GRP-CAPEX-2026"
+      },
+      "data_status": "verified",
+      "category": 2,
+      "supplier": null,
+      "spend_eur": 1800000,
+      "quantity": null,
+      "unit": null,
+      "physical_factor": null,
+      "spend_factor": "FE-MON-ELECTRONIQUE",
+      "material": null
+    }
+  ],
+  "transport": [
+    {
+      "id": "S3C4-2025-MOT-NDFEB-MER",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "label": "Aimants NdFeB — fret maritime Ningbo → Fos-sur-Mer",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-MOT-NDFEB-MER-2025"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 36.6,
+      "distance_km": 19300,
+      "factor": "FE-FRET-MARITIME",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C4-2025-MOT-NDFEB-ROUTE",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "label": "Aimants NdFeB — pré et post-acheminement routier",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-MOT-NDFEB-ROUTE-2025"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 36.6,
+      "distance_km": 320,
+      "factor": "FE-FRET-PL",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C4-2025-MOT-METAUX",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "label": "Cuivre, aluminium et aciers — fournisseurs européens",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-MOT-METAUX-2025"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 2639.4,
+      "distance_km": 870,
+      "factor": "FE-FRET-PL",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C4-2025-CAB-METAUX",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "label": "Aciers, aluminium, composites et plastiques — fournisseurs européens",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-CAB-METAUX-2025"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 8429.7,
+      "distance_km": 610,
+      "factor": "FE-FRET-PL",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C4-2025-CAB-VITRAGE",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "label": "Vitrages Altiverre — livraisons routières (distance moyenne déclarée)",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-CAB-VITRAGE-2025"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 663.6,
+      "distance_km": 480,
+      "factor": "FE-FRET-PL",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C4-2025-CAB-LIVRAISON",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "label": "Livraison des cabines aux constructeurs (rendu destination, payé par le groupe)",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-CAB-LIVRAISON-2025"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 8760.0,
+      "distance_km": 640,
+      "factor": "FE-FRET-PL",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C4-2025-PWR-COMPOSANTS-AIR",
+      "entity": "asterion-power",
+      "year": 2025,
+      "label": "Composants électroniques — fret aérien Shenzhen → Casablanca",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-PWR-COMPOSANTS-AIR-2025"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 15.8,
+      "distance_km": 10900,
+      "factor": "FE-FRET-AERIEN",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C4-2025-PWR-COMPOSANTS-MER",
+      "entity": "asterion-power",
+      "year": 2025,
+      "label": "Composants électroniques — fret maritime Asie → Tanger Med",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-PWR-COMPOSANTS-MER-2025"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 182.6,
+      "distance_km": 16100,
+      "factor": "FE-FRET-MARITIME",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C4-2025-PWR-METAUX",
+      "entity": "asterion-power",
+      "year": 2025,
+      "label": "Tôles et cuivre — fournisseurs marocains et espagnols",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-PWR-METAUX-2025"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 2230.6,
+      "distance_km": 410,
+      "factor": "FE-FRET-PL",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C4-2025-PWR-INTRAGROUPE",
+      "entity": "asterion-power",
+      "year": 2025,
+      "label": "Navettes Tanger → Lyon (transporteur tiers, ferry compris)",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-PWR-INTRAGROUPE-2025"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 1080.0,
+      "distance_km": 1950,
+      "factor": "FE-FRET-PL",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C9-2025-MOT-CLIENTS",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "label": "Moteurs livrés départ usine aux constructeurs européens (transport client)",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-MOT-CLIENTS-2025"
+      },
+      "data_status": "estimated",
+      "category": 9,
+      "mass_t": 3192.0,
+      "distance_km": 780,
+      "factor": "FE-FRET-PL",
+      "paid_by": "customer"
+    },
+    {
+      "id": "S3C9-2025-PWR-CLIENTS",
+      "entity": "asterion-power",
+      "year": 2025,
+      "label": "Armoires livrées départ usine aux clients européens (transport client)",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-PWR-CLIENTS-2025"
+      },
+      "data_status": "estimated",
+      "category": 9,
+      "mass_t": 2621.4,
+      "distance_km": 2300,
+      "factor": "FE-FRET-PL",
+      "paid_by": "customer"
+    },
+    {
+      "id": "S3C4-2026-MOT-NDFEB-MER",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "label": "Aimants NdFeB — fret maritime Ningbo → Fos-sur-Mer",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-MOT-NDFEB-MER-2026"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 39.2,
+      "distance_km": 19300,
+      "factor": "FE-FRET-MARITIME",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C4-2026-MOT-NDFEB-ROUTE",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "label": "Aimants NdFeB — pré et post-acheminement routier",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-MOT-NDFEB-ROUTE-2026"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 39.2,
+      "distance_km": 320,
+      "factor": "FE-FRET-PL",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C4-2026-MOT-METAUX",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "label": "Cuivre, aluminium et aciers — fournisseurs européens",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-MOT-METAUX-2026"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 2827.8,
+      "distance_km": 870,
+      "factor": "FE-FRET-PL",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C4-2026-CAB-METAUX",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "label": "Aciers, aluminium, composites et plastiques — fournisseurs européens",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-CAB-METAUX-2026"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 8776.2,
+      "distance_km": 610,
+      "factor": "FE-FRET-PL",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C4-2026-CAB-VITRAGE",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "label": "Vitrages Altiverre — livraisons routières (distance moyenne déclarée)",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-CAB-VITRAGE-2026"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 690.8,
+      "distance_km": 480,
+      "factor": "FE-FRET-PL",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C4-2026-CAB-LIVRAISON",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "label": "Livraison des cabines aux constructeurs (rendu destination, payé par le groupe)",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-CAB-LIVRAISON-2026"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 9120.0,
+      "distance_km": 640,
+      "factor": "FE-FRET-PL",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C4-2026-PWR-COMPOSANTS-AIR",
+      "entity": "asterion-power",
+      "year": 2026,
+      "label": "Composants électroniques — fret aérien Shenzhen → Casablanca",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-PWR-COMPOSANTS-AIR-2026"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 18.0,
+      "distance_km": 10900,
+      "factor": "FE-FRET-AERIEN",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C4-2026-PWR-COMPOSANTS-MER",
+      "entity": "asterion-power",
+      "year": 2026,
+      "label": "Composants électroniques — fret maritime Asie → Tanger Med",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-PWR-COMPOSANTS-MER-2026"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 207.7,
+      "distance_km": 16100,
+      "factor": "FE-FRET-MARITIME",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C4-2026-PWR-METAUX",
+      "entity": "asterion-power",
+      "year": 2026,
+      "label": "Tôles et cuivre — fournisseurs marocains et espagnols",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-PWR-METAUX-2026"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 2537.6,
+      "distance_km": 410,
+      "factor": "FE-FRET-PL",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C4-2026-PWR-INTRAGROUPE",
+      "entity": "asterion-power",
+      "year": 2026,
+      "label": "Navettes Tanger → Lyon (transporteur tiers, ferry compris)",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-PWR-INTRAGROUPE-2026"
+      },
+      "data_status": "estimated",
+      "category": 4,
+      "mass_t": 1150.0,
+      "distance_km": 1950,
+      "factor": "FE-FRET-PL",
+      "paid_by": "company"
+    },
+    {
+      "id": "S3C9-2026-MOT-CLIENTS",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "label": "Moteurs livrés départ usine aux constructeurs européens (transport client)",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-MOT-CLIENTS-2026"
+      },
+      "data_status": "estimated",
+      "category": 9,
+      "mass_t": 3420.0,
+      "distance_km": 780,
+      "factor": "FE-FRET-PL",
+      "paid_by": "customer"
+    },
+    {
+      "id": "S3C9-2026-PWR-CLIENTS",
+      "entity": "asterion-power",
+      "year": 2026,
+      "label": "Armoires livrées départ usine aux clients européens (transport client)",
+      "evidence": {
+        "type": "bons de livraison et déclarations des transporteurs",
+        "reference": "TRP-PWR-CLIENTS-2026"
+      },
+      "data_status": "estimated",
+      "category": 9,
+      "mass_t": 2982.2,
+      "distance_km": 2300,
+      "factor": "FE-FRET-PL",
+      "paid_by": "customer"
+    }
+  ],
+  "waste": [
+    {
+      "id": "S3C5-2025-LYO-METAUX",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "site": "lyon",
+      "label": "Chutes métalliques (cuivre, aluminium, acier)",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-LYO-METAUX-2025"
+      },
+      "data_status": "verified",
+      "mass_t": 92.1,
+      "factor": "FE-DECHET-METAL-RECYCL",
+      "treatment": "recyclage matière"
+    },
+    {
+      "id": "S3C5-2025-GRE-METAUX",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "site": "grenoble",
+      "label": "Chutes de tôles magnétiques et de cuivre",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-GRE-METAUX-2025"
+      },
+      "data_status": "verified",
+      "mass_t": 41.4,
+      "factor": "FE-DECHET-METAL-RECYCL",
+      "treatment": "recyclage matière"
+    },
+    {
+      "id": "S3C5-2025-STE-METAUX",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "site": "saint-etienne",
+      "label": "Chutes d'acier et d'aluminium",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-STE-METAUX-2025"
+      },
+      "data_status": "verified",
+      "mass_t": 334.6,
+      "factor": "FE-DECHET-METAL-RECYCL",
+      "treatment": "recyclage matière"
+    },
+    {
+      "id": "S3C5-2025-TNG-METAUX",
+      "entity": "asterion-power",
+      "year": 2025,
+      "site": "tanger",
+      "label": "Chutes de tôles et de cuivre",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-TNG-METAUX-2025"
+      },
+      "data_status": "verified",
+      "mass_t": 133.5,
+      "factor": "FE-DECHET-METAL-RECYCL",
+      "treatment": "recyclage matière"
+    },
+    {
+      "id": "S3C5-2025-LYO-DIB",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "site": "lyon",
+      "label": "Déchets non dangereux en mélange",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-LYO-DIB-2025"
+      },
+      "data_status": "verified",
+      "mass_t": 86.5,
+      "factor": "FE-DECHET-DIB-INCIN",
+      "treatment": "incinération avec valorisation énergétique"
+    },
+    {
+      "id": "S3C5-2025-STE-DIB",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "site": "saint-etienne",
+      "label": "Déchets non dangereux en mélange",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-STE-DIB-2025"
+      },
+      "data_status": "verified",
+      "mass_t": 173.0,
+      "factor": "FE-DECHET-DIB-INCIN",
+      "treatment": "incinération avec valorisation énergétique"
+    },
+    {
+      "id": "S3C5-2025-TNG-DIB",
+      "entity": "asterion-power",
+      "year": 2025,
+      "site": "tanger",
+      "label": "Déchets non dangereux en mélange",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-TNG-DIB-2025"
+      },
+      "data_status": "verified",
+      "mass_t": 54.5,
+      "factor": "FE-DECHET-DIB-ENFOUI",
+      "treatment": "enfouissement"
+    },
+    {
+      "id": "S3C5-2025-STE-DD",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "site": "saint-etienne",
+      "label": "Boues de peinture et solvants usagés",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-STE-DD-2025"
+      },
+      "data_status": "verified",
+      "mass_t": 71.4,
+      "factor": "FE-DECHET-DANGEREUX",
+      "treatment": "incinération de déchets dangereux"
+    },
+    {
+      "id": "S3C5-2025-GRE-DD",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "site": "grenoble",
+      "label": "Résines et vernis usagés",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-GRE-DD-2025"
+      },
+      "data_status": "verified",
+      "mass_t": 19.7,
+      "factor": "FE-DECHET-DANGEREUX",
+      "treatment": "incinération de déchets dangereux"
+    },
+    {
+      "id": "S3C5-2025-STE-CARTON",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "site": "saint-etienne",
+      "label": "Cartons et emballages bois",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-STE-CARTON-2025"
+      },
+      "data_status": "verified",
+      "mass_t": 129.7,
+      "factor": "FE-DECHET-CARTON-RECYCL",
+      "treatment": "recyclage matière"
+    },
+    {
+      "id": "S3C5-2026-LYO-METAUX",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "site": "lyon",
+      "label": "Chutes métalliques (cuivre, aluminium, acier)",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-LYO-METAUX-2026"
+      },
+      "data_status": "verified",
+      "mass_t": 98,
+      "factor": "FE-DECHET-METAL-RECYCL",
+      "treatment": "recyclage matière"
+    },
+    {
+      "id": "S3C5-2026-GRE-METAUX",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "site": "grenoble",
+      "label": "Chutes de tôles magnétiques et de cuivre",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-GRE-METAUX-2026"
+      },
+      "data_status": "verified",
+      "mass_t": 44,
+      "factor": "FE-DECHET-METAL-RECYCL",
+      "treatment": "recyclage matière"
+    },
+    {
+      "id": "S3C5-2026-STE-METAUX",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "site": "saint-etienne",
+      "label": "Chutes d'acier et d'aluminium",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-STE-METAUX-2026"
+      },
+      "data_status": "verified",
+      "mass_t": 356,
+      "factor": "FE-DECHET-METAL-RECYCL",
+      "treatment": "recyclage matière"
+    },
+    {
+      "id": "S3C5-2026-TNG-METAUX",
+      "entity": "asterion-power",
+      "year": 2026,
+      "site": "tanger",
+      "label": "Chutes de tôles et de cuivre",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-TNG-METAUX-2026"
+      },
+      "data_status": "verified",
+      "mass_t": 142,
+      "factor": "FE-DECHET-METAL-RECYCL",
+      "treatment": "recyclage matière"
+    },
+    {
+      "id": "S3C5-2026-LYO-DIB",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "site": "lyon",
+      "label": "Déchets non dangereux en mélange",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-LYO-DIB-2026"
+      },
+      "data_status": "verified",
+      "mass_t": 92,
+      "factor": "FE-DECHET-DIB-INCIN",
+      "treatment": "incinération avec valorisation énergétique"
+    },
+    {
+      "id": "S3C5-2026-STE-DIB",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "site": "saint-etienne",
+      "label": "Déchets non dangereux en mélange",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-STE-DIB-2026"
+      },
+      "data_status": "verified",
+      "mass_t": 184,
+      "factor": "FE-DECHET-DIB-INCIN",
+      "treatment": "incinération avec valorisation énergétique"
+    },
+    {
+      "id": "S3C5-2026-TNG-DIB",
+      "entity": "asterion-power",
+      "year": 2026,
+      "site": "tanger",
+      "label": "Déchets non dangereux en mélange",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-TNG-DIB-2026"
+      },
+      "data_status": "verified",
+      "mass_t": 58,
+      "factor": "FE-DECHET-DIB-ENFOUI",
+      "treatment": "enfouissement"
+    },
+    {
+      "id": "S3C5-2026-STE-DD",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "site": "saint-etienne",
+      "label": "Boues de peinture et solvants usagés",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-STE-DD-2026"
+      },
+      "data_status": "verified",
+      "mass_t": 76,
+      "factor": "FE-DECHET-DANGEREUX",
+      "treatment": "incinération de déchets dangereux"
+    },
+    {
+      "id": "S3C5-2026-GRE-DD",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "site": "grenoble",
+      "label": "Résines et vernis usagés",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-GRE-DD-2026"
+      },
+      "data_status": "verified",
+      "mass_t": 21,
+      "factor": "FE-DECHET-DANGEREUX",
+      "treatment": "incinération de déchets dangereux"
+    },
+    {
+      "id": "S3C5-2026-STE-CARTON",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "site": "saint-etienne",
+      "label": "Cartons et emballages bois",
+      "evidence": {
+        "type": "bordereaux de suivi et registre déchets",
+        "reference": "BSD-STE-CARTON-2026"
+      },
+      "data_status": "verified",
+      "mass_t": 138,
+      "factor": "FE-DECHET-CARTON-RECYCL",
+      "treatment": "recyclage matière"
+    }
+  ],
+  "travel": [
+    {
+      "id": "S3C6-2025-AVION-CC",
+      "entity": "asterion-industries",
+      "year": 2025,
+      "label": "Avion — vols de moins de 1 000 km",
+      "evidence": {
+        "type": "relevé annuel de l'agence de voyages et notes de frais",
+        "reference": "VOY-AVION-CC-2025"
+      },
+      "data_status": "verified",
+      "quantity": 1153200,
+      "unit": "p.km",
+      "factor": "FE-AVION-CC"
+    },
+    {
+      "id": "S3C6-2025-AVION-MC",
+      "entity": "asterion-industries",
+      "year": 2025,
+      "label": "Avion — vols de 1 000 à 3 500 km",
+      "evidence": {
+        "type": "relevé annuel de l'agence de voyages et notes de frais",
+        "reference": "VOY-AVION-MC-2025"
+      },
+      "data_status": "verified",
+      "quantity": 2659800,
+      "unit": "p.km",
+      "factor": "FE-AVION-MC"
+    },
+    {
+      "id": "S3C6-2025-AVION-LC",
+      "entity": "asterion-industries",
+      "year": 2025,
+      "label": "Avion — vols de plus de 3 500 km",
+      "evidence": {
+        "type": "relevé annuel de l'agence de voyages et notes de frais",
+        "reference": "VOY-AVION-LC-2025"
+      },
+      "data_status": "verified",
+      "quantity": 3673500,
+      "unit": "p.km",
+      "factor": "FE-AVION-LC"
+    },
+    {
+      "id": "S3C6-2025-TRAIN",
+      "entity": "asterion-industries",
+      "year": 2025,
+      "label": "Train à grande vitesse",
+      "evidence": {
+        "type": "relevé annuel de l'agence de voyages et notes de frais",
+        "reference": "VOY-TRAIN-2025"
+      },
+      "data_status": "verified",
+      "quantity": 1739100,
+      "unit": "p.km",
+      "factor": "FE-TGV"
+    },
+    {
+      "id": "S3C6-2025-VOITURE",
+      "entity": "asterion-industries",
+      "year": 2025,
+      "label": "Voitures de location et indemnités kilométriques",
+      "evidence": {
+        "type": "relevé annuel de l'agence de voyages et notes de frais",
+        "reference": "VOY-VOITURE-2025"
+      },
+      "data_status": "estimated",
+      "quantity": 595200,
+      "unit": "km",
+      "factor": "FE-VOITURE"
+    },
+    {
+      "id": "S3C6-2025-HOTEL",
+      "entity": "asterion-industries",
+      "year": 2025,
+      "label": "Nuitées d'hôtel",
+      "evidence": {
+        "type": "relevé annuel de l'agence de voyages et notes de frais",
+        "reference": "VOY-HOTEL-2025"
+      },
+      "data_status": "verified",
+      "quantity": 6417,
+      "unit": "nuitee",
+      "factor": "FE-HOTEL"
+    },
+    {
+      "id": "S3C6-2026-AVION-CC",
+      "entity": "asterion-industries",
+      "year": 2026,
+      "label": "Avion — vols de moins de 1 000 km",
+      "evidence": {
+        "type": "relevé annuel de l'agence de voyages et notes de frais",
+        "reference": "VOY-AVION-CC-2026"
+      },
+      "data_status": "verified",
+      "quantity": 1240000,
+      "unit": "p.km",
+      "factor": "FE-AVION-CC"
+    },
+    {
+      "id": "S3C6-2026-AVION-MC",
+      "entity": "asterion-industries",
+      "year": 2026,
+      "label": "Avion — vols de 1 000 à 3 500 km",
+      "evidence": {
+        "type": "relevé annuel de l'agence de voyages et notes de frais",
+        "reference": "VOY-AVION-MC-2026"
+      },
+      "data_status": "verified",
+      "quantity": 2860000,
+      "unit": "p.km",
+      "factor": "FE-AVION-MC"
+    },
+    {
+      "id": "S3C6-2026-AVION-LC",
+      "entity": "asterion-industries",
+      "year": 2026,
+      "label": "Avion — vols de plus de 3 500 km",
+      "evidence": {
+        "type": "relevé annuel de l'agence de voyages et notes de frais",
+        "reference": "VOY-AVION-LC-2026"
+      },
+      "data_status": "verified",
+      "quantity": 3950000,
+      "unit": "p.km",
+      "factor": "FE-AVION-LC"
+    },
+    {
+      "id": "S3C6-2026-TRAIN",
+      "entity": "asterion-industries",
+      "year": 2026,
+      "label": "Train à grande vitesse",
+      "evidence": {
+        "type": "relevé annuel de l'agence de voyages et notes de frais",
+        "reference": "VOY-TRAIN-2026"
+      },
+      "data_status": "verified",
+      "quantity": 1870000,
+      "unit": "p.km",
+      "factor": "FE-TGV"
+    },
+    {
+      "id": "S3C6-2026-VOITURE",
+      "entity": "asterion-industries",
+      "year": 2026,
+      "label": "Voitures de location et indemnités kilométriques",
+      "evidence": {
+        "type": "relevé annuel de l'agence de voyages et notes de frais",
+        "reference": "VOY-VOITURE-2026"
+      },
+      "data_status": "estimated",
+      "quantity": 640000,
+      "unit": "km",
+      "factor": "FE-VOITURE"
+    },
+    {
+      "id": "S3C6-2026-HOTEL",
+      "entity": "asterion-industries",
+      "year": 2026,
+      "label": "Nuitées d'hôtel",
+      "evidence": {
+        "type": "relevé annuel de l'agence de voyages et notes de frais",
+        "reference": "VOY-HOTEL-2026"
+      },
+      "data_status": "verified",
+      "quantity": 6900,
+      "unit": "nuitee",
+      "factor": "FE-HOTEL"
+    }
+  ],
+  "commuting": [
+    {
+      "id": "S3C7-2025-LYO",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "site": "lyon",
+      "label": "Domicile-travail — Lyon",
+      "evidence": {
+        "type": "enquête mobilité annuelle",
+        "reference": "ENQ-MOB-LYO-2025"
+      },
+      "data_status": "estimated",
+      "employees": 505,
+      "days_on_site": 196,
+      "one_way_km": 16.0,
+      "modal_split": {
+        "voiture": 0.52,
+        "transports_en_commun": 0.31,
+        "modes_actifs": 0.17
+      },
+      "mode_factors": {
+        "voiture": "FE-VOITURE-PKM",
+        "transports_en_commun": "FE-TC-URBAIN",
+        "modes_actifs": null
+      }
+    },
+    {
+      "id": "S3C7-2025-GRE",
+      "entity": "asterion-motion",
+      "year": 2025,
+      "site": "grenoble",
+      "label": "Domicile-travail — Grenoble",
+      "evidence": {
+        "type": "enquête mobilité annuelle",
+        "reference": "ENQ-MOB-GRE-2025"
+      },
+      "data_status": "estimated",
+      "employees": 119,
+      "days_on_site": 205,
+      "one_way_km": 19.0,
+      "modal_split": {
+        "voiture": 0.68,
+        "transports_en_commun": 0.18,
+        "modes_actifs": 0.14
+      },
+      "mode_factors": {
+        "voiture": "FE-VOITURE-PKM",
+        "transports_en_commun": "FE-TC-URBAIN",
+        "modes_actifs": null
+      }
+    },
+    {
+      "id": "S3C7-2025-STE",
+      "entity": "asterion-cabins",
+      "year": 2025,
+      "site": "saint-etienne",
+      "label": "Domicile-travail — Saint Etienne",
+      "evidence": {
+        "type": "enquête mobilité annuelle",
+        "reference": "ENQ-MOB-STE-2025"
+      },
+      "data_status": "estimated",
+      "employees": 613,
+      "days_on_site": 210,
+      "one_way_km": 21.0,
+      "modal_split": {
+        "voiture": 0.81,
+        "transports_en_commun": 0.11,
+        "modes_actifs": 0.08
+      },
+      "mode_factors": {
+        "voiture": "FE-VOITURE-PKM",
+        "transports_en_commun": "FE-TC-URBAIN",
+        "modes_actifs": null
+      }
+    },
+    {
+      "id": "S3C7-2025-TNG",
+      "entity": "asterion-power",
+      "year": 2025,
+      "site": "tanger",
+      "label": "Domicile-travail — Tanger",
+      "evidence": {
+        "type": "enquête mobilité annuelle",
+        "reference": "ENQ-MOB-TNG-2025"
+      },
+      "data_status": "estimated",
+      "employees": 299,
+      "days_on_site": 228,
+      "one_way_km": 14.0,
+      "modal_split": {
+        "voiture": 0.22,
+        "navette_autocar": 0.64,
+        "modes_actifs": 0.14
+      },
+      "mode_factors": {
+        "voiture": "FE-VOITURE-PKM",
+        "navette_autocar": "FE-AUTOCAR",
+        "modes_actifs": null
+      }
+    },
+    {
+      "id": "S3C7-2026-LYO",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "site": "lyon",
+      "label": "Domicile-travail — Lyon",
+      "evidence": {
+        "type": "enquête mobilité annuelle",
+        "reference": "ENQ-MOB-LYO-2026"
+      },
+      "data_status": "estimated",
+      "employees": 528,
+      "days_on_site": 196,
+      "one_way_km": 16.0,
+      "modal_split": {
+        "voiture": 0.52,
+        "transports_en_commun": 0.31,
+        "modes_actifs": 0.17
+      },
+      "mode_factors": {
+        "voiture": "FE-VOITURE-PKM",
+        "transports_en_commun": "FE-TC-URBAIN",
+        "modes_actifs": null
+      }
+    },
+    {
+      "id": "S3C7-2026-GRE",
+      "entity": "asterion-motion",
+      "year": 2026,
+      "site": "grenoble",
+      "label": "Domicile-travail — Grenoble",
+      "evidence": {
+        "type": "enquête mobilité annuelle",
+        "reference": "ENQ-MOB-GRE-2026"
+      },
+      "data_status": "estimated",
+      "employees": 124,
+      "days_on_site": 205,
+      "one_way_km": 19.0,
+      "modal_split": {
+        "voiture": 0.68,
+        "transports_en_commun": 0.18,
+        "modes_actifs": 0.14
+      },
+      "mode_factors": {
+        "voiture": "FE-VOITURE-PKM",
+        "transports_en_commun": "FE-TC-URBAIN",
+        "modes_actifs": null
+      }
+    },
+    {
+      "id": "S3C7-2026-STE",
+      "entity": "asterion-cabins",
+      "year": 2026,
+      "site": "saint-etienne",
+      "label": "Domicile-travail — Saint Etienne",
+      "evidence": {
+        "type": "enquête mobilité annuelle",
+        "reference": "ENQ-MOB-STE-2026"
+      },
+      "data_status": "estimated",
+      "employees": 641,
+      "days_on_site": 210,
+      "one_way_km": 21.0,
+      "modal_split": {
+        "voiture": 0.81,
+        "transports_en_commun": 0.11,
+        "modes_actifs": 0.08
+      },
+      "mode_factors": {
+        "voiture": "FE-VOITURE-PKM",
+        "transports_en_commun": "FE-TC-URBAIN",
+        "modes_actifs": null
+      }
+    },
+    {
+      "id": "S3C7-2026-TNG",
+      "entity": "asterion-power",
+      "year": 2026,
+      "site": "tanger",
+      "label": "Domicile-travail — Tanger",
+      "evidence": {
+        "type": "enquête mobilité annuelle",
+        "reference": "ENQ-MOB-TNG-2026"
+      },
+      "data_status": "estimated",
+      "employees": 312,
+      "days_on_site": 228,
+      "one_way_km": 14.0,
+      "modal_split": {
+        "voiture": 0.22,
+        "navette_autocar": 0.64,
+        "modes_actifs": 0.14
+      },
+      "mode_factors": {
+        "voiture": "FE-VOITURE-PKM",
+        "navette_autocar": "FE-AUTOCAR",
+        "modes_actifs": null
+      }
+    }
+  ]
+}

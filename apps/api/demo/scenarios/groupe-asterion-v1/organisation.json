@@ -1,0 +1,174 @@
+{
+  "group_key": "groupe-asterion",
+  "group_name": "Groupe Asterion",
+  "synthetic": true,
+  "disclaimer": "Groupe Asterion est une entreprise entièrement fictive. Toutes les données de ce dossier sont une simulation construite pour la démonstration : elles n'ont aucune valeur d'attestation et ne décrivent aucune entreprise réelle.",
+  "sector": "Systèmes électromécaniques pour la mobilité lourde (bus, autocars, véhicules utilitaires lourds)",
+  "nace_hint": "C27.11 — Fabrication de moteurs, génératrices et transformateurs électriques (activité principale)",
+  "headquarters_country": "FR",
+  "consolidation_method": "operational_control",
+  "reporting_year": 2026,
+  "base_year": 2025,
+  "reporting_framework": "ESRS révisés — règlement délégué (UE) 2026/1563, application anticipée sur l'exercice 2026",
+  "regulatory_basis": [
+    "Directive (UE) 2026/470 (Omnibus I) — champ CSRD : plus de 1 000 salariés et plus de 450 M€ de chiffre d'affaires net",
+    "Grande entreprise de la vague 2 : premier exercice obligatoire 2027 ; exercice 2026 traité à blanc",
+    "Code de l'environnement, art. L229-25 — BEGES (personne morale de plus de 500 salariés en France)"
+  ],
+  "entities": [
+    {
+      "key": "asterion-industries",
+      "legal_name": "Asterion Industries SA",
+      "legal_form": "SA",
+      "role": "Société mère — direction, achats groupe, R&D",
+      "country": "FR",
+      "consolidation": "full",
+      "ownership_pct": 100,
+      "figures": [
+        {
+          "year": 2025,
+          "net_revenue_eur": 0,
+          "employees_average": 114,
+          "fte": 111.0
+        },
+        {
+          "year": 2026,
+          "net_revenue_eur": 0,
+          "employees_average": 121,
+          "fte": 118.0
+        }
+      ]
+    },
+    {
+      "key": "asterion-motion",
+      "legal_name": "Asterion Motion SAS",
+      "legal_form": "SAS",
+      "role": "Moteurs électriques de traction pour bus et poids lourds",
+      "country": "FR",
+      "consolidation": "full",
+      "ownership_pct": 100,
+      "figures": [
+        {
+          "year": 2025,
+          "net_revenue_eur": 238200000,
+          "employees_average": 521,
+          "fte": 506.0
+        },
+        {
+          "year": 2026,
+          "net_revenue_eur": 261400000,
+          "employees_average": 549,
+          "fte": 534.0
+        }
+      ]
+    },
+    {
+      "key": "asterion-cabins",
+      "legal_name": "Asterion Cabins SAS",
+      "legal_form": "SAS",
+      "role": "Cabines et faces avant pour bus et autocars",
+      "country": "FR",
+      "consolidation": "full",
+      "ownership_pct": 100,
+      "figures": [
+        {
+          "year": 2025,
+          "net_revenue_eur": 236500000,
+          "employees_average": 647,
+          "fte": 628.0
+        },
+        {
+          "year": 2026,
+          "net_revenue_eur": 247900000,
+          "employees_average": 660,
+          "fte": 641.0
+        }
+      ]
+    },
+    {
+      "key": "asterion-power",
+      "legal_name": "Asterion Power Systems SARL",
+      "legal_form": "SARL (droit marocain)",
+      "role": "Armoires de puissance et convertisseurs de traction",
+      "country": "MA",
+      "consolidation": "full",
+      "ownership_pct": 100,
+      "figures": [
+        {
+          "year": 2025,
+          "net_revenue_eur": 79800000,
+          "employees_average": 297,
+          "fte": 290.0
+        },
+        {
+          "year": 2026,
+          "net_revenue_eur": 91300000,
+          "employees_average": 318,
+          "fte": 312.0
+        }
+      ]
+    }
+  ],
+  "sites": [
+    {
+      "key": "lyon",
+      "name": "Siège et usine d'assemblage moteurs",
+      "entity": "asterion-motion",
+      "city": "Lyon",
+      "country": "FR",
+      "grid_zone": "FR",
+      "latitude": 45.764,
+      "longitude": 4.8357,
+      "role": "assemblage moteurs, bancs d'essai, siège du groupe"
+    },
+    {
+      "key": "grenoble",
+      "name": "Atelier de bobinage",
+      "entity": "asterion-motion",
+      "city": "Grenoble",
+      "country": "FR",
+      "grid_zone": "FR",
+      "latitude": 45.187,
+      "longitude": 5.7245,
+      "role": "bobinage et imprégnation des stators"
+    },
+    {
+      "key": "saint-etienne",
+      "name": "Usine de cabines",
+      "entity": "asterion-cabins",
+      "city": "Saint-Étienne",
+      "country": "FR",
+      "grid_zone": "FR",
+      "latitude": 45.4397,
+      "longitude": 4.3872,
+      "role": "tôlerie, soudure, peinture et assemblage des cabines"
+    },
+    {
+      "key": "tanger",
+      "name": "Usine d'électronique de puissance",
+      "entity": "asterion-power",
+      "city": "Tanger",
+      "country": "MA",
+      "grid_zone": "MA",
+      "latitude": 35.7595,
+      "longitude": -5.834,
+      "role": "assemblage d'armoires de puissance et de convertisseurs"
+    }
+  ],
+  "value_chain_partners": [
+    {
+      "key": "altiverre",
+      "legal_name": "Altiverre SAS",
+      "relationship": "supplier",
+      "siren": "000 000 000",
+      "naf_code": "23.12Z",
+      "activity": "Façonnage et transformation du verre plat : vitrages isolants, feuilletés et trempés",
+      "fiscal_year": 2026,
+      "net_revenue_eur": 85000000,
+      "employees_approx": 350,
+      "reporting_framework": "Standard volontaire — règlement délégué (UE) 2026/1560",
+      "value_chain_cap_protected": true,
+      "source_note": "Société fictive commune aux projets PROBANT et FinVal Studio du même portfolio ; profil repris sans modification. Moins de 1 000 salariés : protégée par le plafond chaîne de valeur, elle ne répond qu'aux demandes couvertes par le standard volontaire."
+    }
+  ]
+}
